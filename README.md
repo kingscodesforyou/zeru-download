@@ -5,9 +5,9 @@
 ## 最新版本直链（始终指向最新 Release）
 
 * **Windows (x64 安装包 .exe)**：
-  [https://github.com/kingscodesforyou/zeru-download/releases/latest/download/Zeru-Setup-win-x64.exe](https://github.com/kingscodesforyou/zeru-download/releases/latest/download/Zeru-Setup-win-x64.exe)
+  [https://github.com/kingscodesforyou/zeru-download/releases/latest/download/Zeru-CN-Setup-win-x64.exe](https://github.com/kingscodesforyou/zeru-download/releases/latest/download/Zeru-CN-Setup-win-x64.exe)
 * **Windows (x64 MSI 安装包 .msi)**：
-  [https://github.com/kingscodesforyou/zeru-download/releases/latest/download/Zeru-win-x64.msi](https://github.com/kingscodesforyou/zeru-download/releases/latest/download/Zeru-win-x64.msi)
+  [https://github.com/kingscodesforyou/zeru-download/releases/latest/download/Zeru-CN-win-x64.msi](https://github.com/kingscodesforyou/zeru-download/releases/latest/download/Zeru-CN-win-x64.msi)
 
 ## 所有历史版本
 
