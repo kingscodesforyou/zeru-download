@@ -81,7 +81,7 @@ On Linux the default hotkeys all use a `Ctrl + Alt + Shift +` prefix (avoiding t
 
 ## Auto-update
 
-* **In-app updates**: the Windows installer (`.exe`) and the Linux AppImage. Update packages are verified with an Ed25519 signature and won't install if verification fails.
+* **In-app updates**: the Windows installer (`.exe`), macOS and the Linux AppImage. Update packages are verified with an Ed25519 signature and won't install if verification fails.
 * **Manual upgrade only**: `.msi`, `.deb`, `.rpm` — the client shows you a manual download hint instead of pulling tens of megabytes and then failing.
 * The client checks for new versions against these two manifests (uploaded last, so you never hit dead links):
 
