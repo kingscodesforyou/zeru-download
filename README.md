@@ -7,7 +7,7 @@
 本仓库是官方安装包的公开分发仓：官网下载按钮指向这里的 Release 资产（中文站主通道为 Gitee 镜像，这里是备用通道），客户端自动更新清单也放在这里。仓库**只托管安装包与更新清单，不含源代码**。
 
 > 不知道选哪个文件？直接去官网点「下载」就好，页面会按你的系统自动匹配：
-> [zeru.zhuriver.com](https://zeru.zhuriver.com) · [zeru.cc](https://zeru.cc)
+>  [zeru.cc](https://zeru.cc)
 
 ## 直接下载（最新版本）
 
@@ -100,10 +100,10 @@ Gitee 镜像：[gitee.com/value-bucm/zeru-download](https://gitee.com/value-bucm
 
 ## 相关链接
 
-* 官网：[zeru.zhuriver.com](https://zeru.zhuriver.com) · [zeru.cc](https://zeru.cc)
-* 使用指南：[zhuriver.com/docs](https://zeru.zhuriver.com/docs/) · [zeru.cc/docs](https://zeru.cc/docs/)
-* 定价与账号：[定价与购买](https://zeru.zhuriver.com/app/pricing)
-* 问题反馈与咨询：server@zhuriver.com · support@zeru.cc
+* 官网： [zeru.cc](https://zeru.cc)
+* 使用指南： [zeru.cc/docs](https://zeru.cc/docs/)
+* 定价与账号：[定价与购买](https://zeru.cc/app/pricing)
+* 问题反馈与咨询： support@zeru.cc
 
 ## English
 
